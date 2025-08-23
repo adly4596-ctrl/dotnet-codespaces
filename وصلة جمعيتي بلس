@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>وصلة جمعيتي بلاس — كيف تعمل المنصّة</title>
+  <meta name="description" content="كيف تعمل وصلة جمعيتي بلاس: تنظيم الجمعيات، طرق الدفع، KYC، الرسوم، القروض، ونظام النقاط." />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#f8fafc;--card:#fff;--muted:#64748b;--fg:#0f172a;
+      --primary:#4f46e5;--accent:#10b981;--border:#e6eef8;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;font-family:'Cairo',sans-serif;background:var(--bg);color:var(--fg);line-height:1.6}
+    a{text-decoration:none;color:inherit}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    header{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 20px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--primary));color:#fff;display:grid;place-items:center;font-weight:900}
+    .menu{display:flex;gap:14px;align-items:center}
+    .cta{background:var(--primary);color:#fff;padding:10px 14px;border-radius:10px}
+    /* Hero */
+    .hero{background:linear-gradient(180deg,#f0f7ff,#fff);padding:36px 0 28px}
+    .hero-grid{display:grid;grid-template-columns:1fr 420px;gap:22px;align-items:start}
+    h1{font-size:30px;margin:0}
+    .lead{color:var(--muted);margin-top:8px}
+    .card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .small{font-size:13px;color:var(--muted)}
+    .steps{display:grid;gap:12px;margin-top:18px}
+    .step{display:flex;gap:12px;align-items:flex-start}
+    .dot{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700}
+    /* Plans */
+    .plans{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:18px}
+    .plan{padding:14px;border-radius:12px;border:1px solid var(--border);background:var(--card)}
+    .price{font-weight:800;font-size:22px;color:var(--primary)}
+    /* How it works content */
+    section{padding:32px 0}
+    h2{margin:0 0 12px;font-size:20px}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .methods{display:flex;flex-wrap:wrap;gap:10px}
+    .method{background:#fff;border:1px solid var(--border);padding:10px 12px;border-radius:10px}
+    /* accordion */
+    .faq .q{cursor:pointer;padding:12px;border-radius:10px;border:1px solid var(--border);background:#fff;display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .faq .a{padding:12px;border-radius:10px;border-left:4px solid var(--primary);background:#fff;margin-bottom:12px;display:none}
+    /* footer */
+    footer{padding:24px 0;border-top:1px solid var(--border);background:#fff;margin-top:18px}
+    /* responsive */
+    @media (max-width:900px){
+      .hero-grid{grid-template-columns:1fr}
+      .plans{grid-template-columns:1fr}
+      .grid-2{grid-template-columns:1fr}
+      .menu{display:none}
+    }
+    /* small helpers */
+    .muted{color:var(--muted)}
+    .badge{display:inline-block;background:var(--accent);color:#fff;padding:6px 10px;border-radius:999px;font-weight:700}
+    .form-row{display:grid;gap:8px;margin-top:10px}
+    input,select,textarea{padding:10px;border:1px solid var(--border);border-radius:10px}
+    button{cursor:pointer;border:0;padding:10px 12px;border-radius:10px}
+    .btn-primary{background:var(--primary);color:#fff}
+    .btn-ghost{background:#fff;border:1px solid var(--border)}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo">＋</div>
+        <div>
+          <div style="font-weight:800">وصلة جمعيتي بلاس</div>
+          <div class="small">منصة إدارة الجمعيات والتحويش</div>
+        </div>
+      </div>
+      <div class="menu">
+        <a href="#how">كيف تعمل</a>
+        <a href="#plans">الخطط</a>
+        <a href="#payments">طرق الدفع</a>
+        <a href="#faq">الأسئلة</a>
+        <a href="#contact" class="cta">انضم الآن</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>كيف تعمل منصة <span style="background:linear-gradient(90deg,var(--accent),var(--primary));-webkit-background-clip:text;color:transparent">وصلة جمعيتي بلاس</span></h1>
+        <p class="lead">تنظيم جمعيات آمن، مواعيد قبض واضحة، مجال للتحويش، ونظام نقاط ومحفزات. نبدأ في القاهرة ونطوّر لباقي المدن.</p>
+
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">الالتزام والمصداقية</div>
+              <div class="small">كل عضو يقبض في ميعاده — إجراءات واضحة للتقديم المبكر والرسوم.</div>
+            </div>
+            <div class="badge">ثقة</div>
+          </div>
+
+          <div class="steps">
+            <div class="step">
+              <div class="dot">1</div>
+              <div>
+                <div style="font-weight:700">اختيار الجمعية</div>
+                <div class="small">اختر مبلغ الشهريّة والمدة (6/10/12 مثلاً).</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="dot">2</div>
+              <div>
+                <div style="font-weight:700">الانضمام والدفع</div>
+                <div class="small">ادفع الاشتراك الأول عبر طرق متعددة أو استخدم مندوبنا للدفع كاش.</div>
+              </div>
+            </div>
+            <div class="step">
+              <div class="dot">3</div>
+              <div>
+                <div style="font-weight:700">دور القبض والقروض</div>
+                <div class="small">بعد أول جمعية قد يتاح لك قرض داخلي حسب التزامك الشهري.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section id="how" style="margin-top:18px">
+          <div class="card">
+            <h2>تفصيل طريقة العمل</h2>
+            <div class="grid-2" style="margin-top:12px">
+              <div>
+                <p class="muted">المنصّة تجمع المشتركين في مجموعات منظمة — كل مجموعة لها مبلغ شهري، مدة محدّدة، وترتيب قبض مُسبق.</p>
+                <ul style="margin:10px 0 0 0;padding-left:18px">
+                  <li>الالتزام بالمواعيد شرط أساسي للحفاظ على السجل.</li>
+                  <li>التقديم للحصول على قبض مبكر يخضع لرسوم إدارية (مثال: 20%).</li>
+                  <li>يمكنك ادخار (تحويش) داخل المنصّة بجانب الجمعية.</li>
+                </ul>
+              </div>
+              <div>
+                <p class="small">لماذا تختارنا؟</p>
+                <ul style="margin:6px 0 0 0;padding-left:18px">
+                  <li>سهولة الانضمام والدفع.</li>
+                  <li>نظام نقاط يكافئ الملتزمين.</li>
+                  <li>دعم مباشر عبر المندوب (محمد عدلي).</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <aside>
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center">
+            <div>
+              <div style="font-weight:800">انضمّ الآن</div>
+              <div class="small">املأ بياناتك وسنتواصل معك</div>
+            </div>
+            <div class="small muted">تجريبي</div>
+          </div>
+
+          <form id="join" class="form-row" style="margin-top:10px">
+            <input id="name" placeholder="الاسم الكامل" required>
+            <input id="phone" placeholder="رقم الهاتف" required>
+            <select id="plan">
+              <option value="1000">جمعية 1000 ج/شهر</option>
+              <option value="2000">جمعية 2000 ج/شهر</option>
+              <option value="3000">جمعية 3000 ج/شهر</option>
+            </select>
+            <select id="months">
+              <option value="3">طلب قبض بعد 3 أشهر (قياسي)</option>
+              <option value="2">طلب قبـض مبكر (تطبّق رسوم)</option>
+            </select>
+            <div style="display:flex;gap:8px">
+              <button type="button" class="btn-primary" id="submitJoin">إرسال الطلب</button>
+              <button type="button" class="btn-ghost" id="callWA">دفع عبر واتساب</button>
+            </div>
+            <div id="joinResult" class="small muted"></div>
+          </form>
+
+          <hr style="margin:12px 0;border:none;border-top:1px solid var(--border)">
+
+          <div class="small">المسؤول: <strong>محمد عدلي</strong><br>واتساب: <a href="https://wa.me/201284529155" target="_blank">01284529155</a></div>
+          <div style="margin-top:8px" class="small muted">مكان لإضافة: رقم البطاقة الضريبية / السجل التجاري</div>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <h3 style="margin:0 0 8px 0">خطط سريعة</h3>
+          <div class="plans">
+            <div class="plan">
+              <div class="price">1,000 ج</div>
+              <div class="small">شهري — مدة تحددها المجموعة</div>
+            </div>
+            <div class="plan">
+              <div class="price">2,000 ج</div>
+              <div class="small">شهري — مناسب لمدخرات أكبر</div>
+            </div>
+            <div class="plan">
+              <div class="price">3,000 ج</div>
+              <div class="small">شهري — فائدة للمجموعات الأعلى</div>
+            </div>
+          </div>
+        </div>
+
+      </aside>
+    </div>
+  </main>
+
+  <section id="plans" class="container">
+    <div class="card">
+      <h2>تفاصيل الخطط والرسوم</h2>
+      <p class="muted">كل خطة تحدد مبلغ الاشتراك الشهري وعدد الأعضاء. في حال طلب قبض مبكر قبل الموعد المتفق عليه تُطبق رسوم إدارية.</p>
+      <div style="margin-top:10px" class="card small">
+        <strong>قاعدة الرسوم:</strong> تقديم موعد القبض قبل 3 أشهر = <strong>20% رسوم إدارية</strong> (قابلة للتعديل عند الاتفاق أو للجهات الموثقة).
+        <div style="margin-top:10px">
+          <label class="small">مثال: ترغب بالقبض بعد شهرين — الرسوم تحسب: </label>
+          <div style="display:flex;gap:8px;margin-top:8px">
+            <input id="exampleAmount" placeholder="مبلغ القبض المتوقع (ج)" type="number">
+            <button id="calcFee" class="btn-ghost">احسب الرسوم</button>
+          </div>
+          <div id="feeResult" class="small muted" style="margin-top:8px"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="payments" class="container">
+    <div class="card">
+      <h2>طرق الدفع والقبض</h2>
+      <div class="methods" style="margin-top:10px">
+        <div class="method">بطاقات بنكية (بوابات)</div>
+        <div class="method">تحويل بنكي</div>
+        <div class="method">محافظ إلكترونية</div>
+        <div class="method">فروع الدفع النقدي / فوري</div>
+        <div class="method">الدفع عن طريق مندوب (كاش)</div>
+      </div>
+
+      <div style="margin-top:12px" class="small muted">
+        ننصح بإضافة بوابة دفع مصرية موثوقة لاحقاً (Paymob, Fawry, PayTabs...) لربط المدفوعات تلقائياً.
+      </div>
+    </div>
+  </section>
+
+  <section id="kyc" class="container">
+    <div class="card">
+      <h2>التحقق والوثائق (KYC)</h2>
+      <p class="muted">لرفع سقف القبض والحصول على مزايا أقل رسوم، نطلب رفع مستندات: بطاقة الرقم القومي، السجل التجاري (للكجمعيات/الشركات)، وإثبات عنوان إذا تطلب.</p>
+      <div class="small" style="margin-top:8px">
+        <strong>ملاحظة أمان:</strong> الملفات تحفظ داخل النظام الآمن ولا تُشارك إلا عند الحاجة القانونية أو لإتمام التعاقد.
+      </div>
+    </div>
+  </section>
+
+  <section id="contracts" class="container">
+    <div class="card">
+      <h2>العقود والضمانات</h2>
+      <p class="muted">كل مشترك يوقّع عقدًا إلكترونيًا قبل بدء المجموعة. النظام يتضمن بنودًا واضحة للتحصيل والرسوم وآليات حل النزاع.</p>
+      <ul style="margin:8px 0 0 18px">
+        <li>نموذج عقد إلكتروني يوضح التزامات الأعضاء.</li>
+        <li>خيار إضافة صندوق ضمان داخلي أو شريك تمويل لتغطية حالات التخلف (خيار مستقبلي).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="faq" class="container">
+    <div class="card faq">
+      <h2>أسئلة شائعة</h2>
+
+      <div class="q">ما إذا كان يمكن طلب قبض مبكر؟ <span class="muted">▼</span></div>
+      <div class="a">نعم لكن يخضع لرسوم إدارية (المعرض في الخطة: 20% كنقطة بداية). الطلب يظهر تأثيره قبل تأكيد الدفع.</div>
+
+      <div class="q">كيف أحصل على قرض من المنصة؟ <span class="muted">▼</span></div>
+      <div class="a">بعد الدخول في أول جمعية والالتزام بالدفع الشهري، يتاح طلب قرض داخلي يتم مراجعته حسب سجل التزامك.</div>
+
+      <div class="q">هل يمكنني سحب النقاط نقدًا؟ <span class="muted">▼</span></div>
+      <div class="a">نعم — نظام النقاط يسمح بالاستبدال وفق حد أدنى (تُنفّذ عمليًا عبر طلب استبدال وتدقيق من الإدارة).</div>
+
+      <div class="q">هل المنصة مرخّصة؟ <span class="muted">▼</span></div>
+      <div class="a">المنصة تعمل بنموذج خدماتي. يُنصح باستشارة محامي لتحديد الصيغة القانونية الأفضل (سجل تجاري، تراخيص دفع، عقود مستخدم).</div>
+
+    </div>
+  </section>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:12px">
+      <div class="small muted">© <span id="year"></span> وصلة جمعيتي بلاس — كل الحقوق محفوظة</div>
+      <div>
+        <a href="https://wa.me/201284529155" target="_blank" class="cta">تواصل عبر واتساب</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // footer year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // accordions (faq)
+    document.querySelectorAll('.faq .q').forEach(q=>{
+      q.addEventListener('click', ()=>{
+        const a = q.nextElementSibling;
+        const visible = a.style.display === 'block';
+        document.querySelectorAll('.faq .a').forEach(x=>x.style.display='none');
+        document.querySelectorAll('.faq .q').forEach(h=>h.querySelector('.muted').textContent='▼');
+        if(!visible){ a.style.display='block'; q.querySelector('.muted').textContent='▲' }
+      });
+    });
+
+    // calc fee example
+    document.getElementById('calcFee').addEventListener('click', ()=>{
+      const val = Number(document.getElementById('exampleAmount').value||0);
+      if(!val || val<=0){ document.getElementById('feeResult').textContent='ادخل مبلغ صحيح.'; return; }
+      const fee = Math.round(val * 0.20);
+      const net = val - fee;
+      document.getElementById('feeResult').textContent = `الرسوم (20%): ${fee} ج — صافي المستلم بعد الرسوم: ${net} ج.`;
+    });
+
+    // join form behavior: mailto + message (demo)
+    document.getElementById('callWA').addEventListener('click', ()=>{
+      window.open('https://wa.me/201284529155','_blank');
+    });
+
+    document.getElementById('submitJoin').addEventListener('click', ()=>{
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const plan = document.getElementById('plan').value;
+      const months = document.getElementById('months').value;
+      if(!name || !phone){ document.getElementById('joinResult').textContent='من فضلك اكمل الاسم والرقم.'; return; }
+      const msg = `الاسم: ${name}\nالهاتف: ${phone}\nالخطة: ${plan}\nموعد القبض: ${months} أشهر\n(طلب تجريبي من وصلة جمعيتي بلاس)`;
+      const mail = 'adlywan14@gmail.com';
+      const subj = encodeURIComponent('طلب انضمام — وصلة جمعيتي بلاس');
+      const body = encodeURIComponent(msg);
+      // mailto fallback (يفتح تطبيق البريد)
+      window.location.href = `mailto:${mail}?subject=${subj}&body=${body}`;
+      document.getElementById('joinResult').textContent = 'تم فتح بريد لإرسال الطلب — أو تواصل عبر واتساب.';
+    });
+  </script>
+</body>
+</html>+m. 
